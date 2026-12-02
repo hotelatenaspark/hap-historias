@@ -1,3 +1,4 @@
 2026-12-01 08:00 buenosdias_01
 2026-12-01 12:00 habitacion_01_A_desde15
 2026-12-01 16:00 lugar_teleferico_a
+2026-12-01 20:00 servicio_ubicacion
