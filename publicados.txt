@@ -8,3 +8,4 @@
 2026-12-02 20:00 temporada_decembrina_A
 2026-12-03 08:00 buenosdias_03
 2026-12-03 12:00 habitacion_03_C_reservahoy
+2026-12-03 16:00 cercania_terminal
