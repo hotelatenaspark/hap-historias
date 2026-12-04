@@ -12,3 +12,4 @@
 2026-12-03 20:00 servicio_planta_A
 2026-12-04 08:00 buenosdias_04
 2026-12-04 12:00 habitacion_08_D_trabajo
+2026-12-04 16:00 lugar_jaji_a
