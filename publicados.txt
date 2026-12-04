@@ -10,3 +10,4 @@
 2026-12-03 12:00 habitacion_03_C_reservahoy
 2026-12-03 16:00 cercania_terminal
 2026-12-03 20:00 servicio_planta_A
+2026-12-04 08:00 buenosdias_04
