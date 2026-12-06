@@ -18,3 +18,4 @@
 2026-12-05 12:00 habitacion_triple_13_E_ninos
 2026-12-05 16:00 lugar_catedral_a
 2026-12-05 20:00 servicio_aguacaliente_C
+2026-12-06 08:00 buenosdias_06
