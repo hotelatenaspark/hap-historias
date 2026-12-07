@@ -21,3 +21,4 @@
 2026-12-06 08:00 buenosdias_06
 2026-12-06 12:00 habitacion_04_A_disponibilidad
 2026-12-06 16:00 lugar_mucuchies_a
+2026-12-06 20:00 temporada_diciembre_D
