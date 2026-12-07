@@ -24,3 +24,4 @@
 2026-12-06 20:00 temporada_diciembre_D
 2026-12-07 08:00 buenosdias_07
 2026-12-07 12:00 habitacion_triple_12_F_familia6
+2026-12-07 16:00 cercania_estadio
