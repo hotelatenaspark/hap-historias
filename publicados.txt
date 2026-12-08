@@ -28,3 +28,4 @@
 2026-12-07 20:00 servicio_estacionamiento_B
 2026-12-08 08:00 especial_08dic
 2026-12-08 12:00 habitacion_05_B_descanso
+2026-12-08 16:00 lugar_jardinbotanico_a
