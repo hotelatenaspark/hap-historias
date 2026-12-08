@@ -26,3 +26,4 @@
 2026-12-07 12:00 habitacion_triple_12_F_familia6
 2026-12-07 16:00 cercania_estadio
 2026-12-07 20:00 servicio_estacionamiento_B
+2026-12-08 08:00 especial_08dic
