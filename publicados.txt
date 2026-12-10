@@ -35,3 +35,4 @@
 2026-12-09 16:00 lugar_apartaderos_a
 2026-12-09 20:00 servicio_limpieza
 2026-12-10 08:00 buenosdias_09
+2026-12-10 12:00 habitacion_triple_14_E_espacio
