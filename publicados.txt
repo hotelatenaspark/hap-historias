@@ -40,3 +40,4 @@
 2026-12-10 20:00 temporada_decembrina_A
 2026-12-11 08:00 buenosdias_10
 2026-12-11 12:00 habitacion_09_A_vienesamerida
+2026-12-11 16:00 cercania_zonamedica
