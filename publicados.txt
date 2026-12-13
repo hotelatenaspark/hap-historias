@@ -46,3 +46,4 @@
 2026-12-12 12:00 habitacion_10_B_comodidad
 2026-12-12 16:00 lugar_azulita_a
 2026-12-12 20:00 temporada_navidad_D
+2026-12-13 08:00 buenosdias_12
