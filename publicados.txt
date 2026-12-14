@@ -51,3 +51,4 @@
 2026-12-13 16:00 lugar_lagunanegra_a
 2026-12-13 20:00 servicio_recepcion
 2026-12-14 08:00 buenosdias_13
+2026-12-14 12:00 habitacion_triple_15_E_estacionamiento
