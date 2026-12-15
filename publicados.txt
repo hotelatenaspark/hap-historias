@@ -53,3 +53,4 @@
 2026-12-14 08:00 buenosdias_13
 2026-12-14 12:00 habitacion_triple_15_E_estacionamiento
 2026-12-14 16:00 lugar_mercado_a
+2026-12-14 20:00 temporada_diciembre_D
