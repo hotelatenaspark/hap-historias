@@ -60,3 +60,4 @@
 2026-12-15 20:00 servicio_cafe_A
 2026-12-16 08:00 buenosdias_15
 2026-12-16 12:00 habitacion_01_A_desde15
+2026-12-16 16:00 cercania_teleferico
