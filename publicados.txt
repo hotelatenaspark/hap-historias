@@ -62,3 +62,4 @@
 2026-12-16 12:00 habitacion_01_A_desde15
 2026-12-16 16:00 cercania_teleferico
 2026-12-16 20:00 temporada_findeano_B
+2026-12-17 08:00 buenosdias_16
