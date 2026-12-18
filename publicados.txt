@@ -66,3 +66,4 @@
 2026-12-17 12:00 habitacion_02_B_pareja
 2026-12-17 16:00 lugar_mucubaji_a
 2026-12-17 20:00 servicio_aire_E
+2026-12-18 08:00 buenosdias_17
