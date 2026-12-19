@@ -72,3 +72,4 @@
 2026-12-18 20:00 temporada_findeano_F
 2026-12-19 08:00 buenosdias_18
 2026-12-19 12:00 habitacion_08_D_trabajo
+2026-12-19 16:00 cercania_plazabolivar
