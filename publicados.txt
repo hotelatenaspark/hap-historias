@@ -78,3 +78,4 @@
 2026-12-20 12:00 habitacion_triple_13_E_ninos
 2026-12-20 16:00 lugar_teleferico_b
 2026-12-20 20:00 temporada_decembrina_A
+2026-12-21 12:00 habitacion_04_A_disponibilidad
