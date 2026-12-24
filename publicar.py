@@ -1,8 +1,8 @@
-"""Publica en Instagram la historia que toca según calendario.csv.
+"""Publica en Instagram las historias que tocan según calendario.csv.
 
-Corre cada 30 min desde GitHub Actions. Publica cualquier franja (8:00, 12:00,
-16:00, 20:00 hora de Venezuela) que ya llegó, tiene menos de 3 h de atraso y
-no aparece en publicados.txt.
+calendario.csv: una fila por historia -> fecha,hora,pieza (hora de Venezuela).
+Corre por cron desde GitHub Actions. Publica toda pieza cuya hora ya llegó,
+es del mismo día, tiene menos de VENTANA de atraso y no está en publicados.txt.
 """
 import csv, json, os, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -12,8 +12,7 @@ API = "https://graph.facebook.com/v25.0"
 IG_ID = os.environ["IG_USER_ID"]
 TOKEN = os.environ["IG_TOKEN"]
 BASE = os.environ["MEDIA_BASE_URL"].rstrip("/")
-HORAS = ["08:00", "12:00", "16:00", "20:00"]
-VENTANA = timedelta(hours=3)
+VENTANA = timedelta(hours=6)
 LOG = "publicados.txt"
 
 
@@ -68,22 +67,23 @@ def main():
 
     hechos = set(open(LOG).read().split("\n")) if os.path.exists(LOG) else set()
     ahora = datetime.now(VE)
-    filas = list(csv.reader(open("calendario.csv")))[1:]
+    filas = [f for f in csv.reader(open("calendario.csv")) if f and f[0][:2] == "20"]
     errores = 0
-    for fila in filas:
-        for hora, nombre in zip(HORAS, fila[1:]):
-            franja = datetime.fromisoformat(f"{fila[0]}T{hora}").replace(tzinfo=VE)
-            clave = f"{fila[0]} {hora} {nombre}"
-            if clave in hechos or not (franja <= ahora <= franja + VENTANA):
-                continue
-            try:
-                mid = publicar(nombre)
-                print("Publicada", clave, mid)
-                with open(LOG, "a") as f:
-                    f.write(clave + "\n")
-            except Exception as e:
-                errores += 1
-                print("ERROR", clave, e, file=sys.stderr)
+    for fecha, hora, nombre in filas:
+        franja = datetime.fromisoformat(f"{fecha}T{hora}").replace(tzinfo=VE)
+        clave = f"{fecha} {hora} {nombre}"
+        if clave in hechos or franja.date() != ahora.date():
+            continue
+        if not (franja <= ahora <= franja + VENTANA):
+            continue
+        try:
+            mid = publicar(nombre)
+            print("Publicada", clave, mid)
+            with open(LOG, "a") as f:
+                f.write(clave + "\n")
+        except Exception as e:
+            errores += 1
+            print("ERROR", clave, e, file=sys.stderr)
     if errores:
         sys.exit(1)
 
