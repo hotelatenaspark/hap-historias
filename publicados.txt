@@ -83,3 +83,4 @@
 2026-12-22 16:00 lugar_catedral_b
 2026-12-22 20:00 temporada_navidad_D
 2026-12-23 16:00 cercania_coromoto
+2026-12-23 20:00 servicio_horarios_C
