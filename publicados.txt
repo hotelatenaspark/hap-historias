@@ -92,3 +92,4 @@
 2026-12-25 16:00 lugar_jardinbotanico_b
 2026-12-25 20:00 servicio_planta_A
 2026-12-26 08:00 buenosdias_05
+2026-12-26 12:00 habitacion_09_A_vienesamerida
