@@ -94,3 +94,4 @@
 2026-12-26 08:00 buenosdias_05
 2026-12-26 12:00 habitacion_09_A_vienesamerida
 2026-12-26 16:00 lugar_apartaderos_b
+2026-12-27 08:00 buenosdias_06
