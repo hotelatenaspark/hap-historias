@@ -96,3 +96,4 @@
 2026-12-26 16:00 lugar_apartaderos_b
 2026-12-27 08:00 buenosdias_06
 2026-12-27 12:00 habitacion_10_B_comodidad
+2026-12-27 16:00 cercania_mercado
