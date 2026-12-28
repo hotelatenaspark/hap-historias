@@ -98,3 +98,5 @@
 2026-12-27 12:00 habitacion_10_B_comodidad
 2026-12-27 16:00 cercania_mercado
 2026-12-27 20:00 servicio_ubicacion
+2026-12-28 12:00 habitacion_07_C_terminal
+2026-12-28 16:00 lugar_plazabolivar_b
