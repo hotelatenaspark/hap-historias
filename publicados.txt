@@ -110,3 +110,5 @@
 2026-12-30 16:00 lugar_azulita_b
 2026-12-30 20:00 temporada_findeano_B
 2026-12-31 08:00 buenosdias_10
+2026-12-31 12:00 habitacion_01_A_desde15
+2026-12-31 16:00 cercania_jardinbotanico
