@@ -113,3 +113,4 @@
 2026-12-31 12:00 habitacion_01_A_desde15
 2026-12-31 16:00 cercania_jardinbotanico
 2026-12-31 20:00 especial_31dic_a
+2027-01-01 12:00 habitacion_02_B_pareja
