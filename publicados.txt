@@ -114,3 +114,5 @@
 2026-12-31 16:00 cercania_jardinbotanico
 2026-12-31 20:00 especial_31dic_a
 2027-01-01 12:00 habitacion_02_B_pareja
+2027-01-01 16:00 lugar_venezueladeantier_b
+2027-01-01 20:00 servicio_planta_A
